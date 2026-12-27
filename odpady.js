@@ -49,7 +49,7 @@
     return row;
   }
   function message(text) {
-    panel.replaceChildren(create('p','waste-message',text));
+    panel.replaceChildren(create('span','waste-message',text));
     list.replaceChildren(create('li','waste-empty','Sprawdź aktualne komunikaty gminy.'));
     source.href = latestNews;
     source.textContent = 'Aktualne komunikaty gminy';
@@ -96,11 +96,12 @@
     const when = days === 0 ? 'Dzisiaj' : days === 1 ? 'Jutro' : 'Za ' + days + ' dni';
     const mainDate = dateNode(next.date);
     mainDate.classList.add('waste-big-date');
-    const label = create('p','waste-next-label','Najbliższy odbiór');
-    const detail = create('p','waste-day',weekdayFormatter.format(dateObj(next.date)) + ' · ' + when);
-    const kinds = create('div','waste-types');
+    const detail = create('span','waste-day',weekdayFormatter.format(dateObj(next.date)) + ' · ' + when);
+    const dayBlock = create('span','waste-next-date');
+    dayBlock.append(mainDate,detail);
+    const kinds = create('span','waste-types');
     next.kinds.forEach(kind => kinds.append(typeNode(kind)));
-    panel.replaceChildren(label,mainDate,detail,kinds);
+    panel.replaceChildren(dayBlock,kinds);
     list.replaceChildren();
     upcoming.slice(1,4).forEach(item => {
       const row = create('li','waste-list-row');
