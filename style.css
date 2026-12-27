@@ -103,3 +103,11 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px}
 :is(h1,h2,.brand-name,.news h3,.history-year,.archive-head h3,.history-callout h3,.archive-card h4,.place-group-title,.place-copy h3,.place-copy h4,.association-motto,.org-motto,.org-facts h3,.org-goals h3){letter-spacing:-.02em}
 .hero h1{letter-spacing:-.025em;line-height:1.02}
 .footer-registration h2,.brand-name small{letter-spacing:0}
+
+/* Nawigacja sekcji stowarzyszenia — pod głównym nagłówkiem. */
+.org-jump{position:sticky;top:89px;z-index:9}
+.org-jump-inner{flex-wrap:nowrap;justify-content:flex-start;justify-content:safe center;overflow-x:auto;padding-inline:8px}
+.org-jump-inner a{flex:none;white-space:nowrap}
+.org-jump ~ section[id]{scroll-margin-top:76px}
+@media(max-width:950px){.org-jump{top:79px}}
+@media(max-width:650px){.org-jump{top:75px}.org-jump-inner{justify-content:flex-start;padding-block:12px}}
