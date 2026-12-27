@@ -42,6 +42,31 @@
   </section>
   <div class="location-strip"><div class="wrap location-flex"><span><span class="location-mark" aria-hidden="true">✦</span> Złoty Potok, gmina Leśna</span><span>Powiat lubański</span><span>Województwo dolnośląskie</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Z%C5%82oty+Potok%2C+gmina+Le%C5%9Bna" target="_blank" rel="noopener">Zobacz na mapie</a></div></div>
 
+  <section class="waste-section wrap" id="odpady" aria-labelledby="waste-heading">
+    <div class="waste-panel">
+      <div class="waste-main">
+        <h2 id="waste-heading">Odbiór odpadów</h2>
+        <p class="waste-route">Złoty Potok · standardowa trasa</p>
+        <div id="waste-next" aria-live="polite">
+          <p>Sprawdź najbliższy termin w harmonogramie gminy.</p>
+        </div>
+      </div>
+      <div class="waste-upcoming">
+        <h3>Kolejne terminy</h3>
+        <ul class="waste-list" id="waste-list" aria-label="Kolejne terminy odbioru odpadów"></ul>
+        <p class="waste-period" id="waste-period"></p>
+        <noscript><p>Włącz JavaScript, aby zobaczyć najbliższy termin, lub otwórz harmonogram gminy.</p></noscript>
+      </div>
+      <div class="waste-footer">
+        <p class="waste-exception"><strong>Trudne dojazdy:</strong> w 2026 r. adresy nr 14, 19, 20, 21, 28, 30, 31 i 32 miały osobny harmonogram. Dla tych adresów sprawdź aktualne terminy w aplikacji „Moje Odpady”.</p>
+        <div class="waste-links">
+          <a id="waste-source" href="https://lesna.pl/odpady/" target="_blank" rel="noopener">Aktualne komunikaty gminy</a>
+          <a href="https://www.zgiuk.pl/moje-odpady" target="_blank" rel="noopener">Aplikacja Moje Odpady</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section wrap village-section" id="o-wsi">
     <div class="intro">
     <div>
@@ -185,5 +210,6 @@
   </div>
 </footer>
 <script src="script.js"></script>
+<script src="odpady.js" defer></script>
 </body>
 </html>
