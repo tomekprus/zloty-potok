@@ -32,19 +32,21 @@
     <details class="waste-panel">
       <summary class="wrap waste-summary">
         <span class="waste-main">
-          <strong id="waste-heading">Najbliższy odbiór odpadów</strong>
+          <strong id="waste-heading">Wywóz odpadów</strong>
           <span class="waste-route">Złoty Potok · trasa standardowa</span>
         </span>
         <span id="waste-next" aria-live="polite">
           <span class="waste-message">Sprawdź najbliższy termin w harmonogramie gminy.</span>
         </span>
-        <span class="waste-toggle">Harmonogram<span class="waste-chevron" aria-hidden="true"></span></span>
+        <span class="waste-toggle">Terminy<span class="waste-chevron" aria-hidden="true"></span></span>
       </summary>
       <div class="wrap waste-expanded">
         <div class="waste-upcoming">
           <h3>Kolejne terminy</h3>
           <ul class="waste-list" id="waste-list" aria-label="Kolejne terminy odbioru odpadów"></ul>
           <p class="waste-period" id="waste-period"></p>
+          <button class="waste-calendar" id="waste-calendar" type="button" hidden>Dodaj terminy do kalendarza</button>
+          <p class="waste-period" id="waste-calendar-hint" hidden>Z przypomnieniem o 18:00 dzień wcześniej, jeśli kalendarz je obsługuje.</p>
           <noscript><p>Włącz JavaScript, aby zobaczyć najbliższy termin, lub otwórz harmonogram gminy.</p></noscript>
         </div>
         <div class="waste-footer">
