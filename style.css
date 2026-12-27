@@ -112,3 +112,11 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px}
 @media(max-width:950px){.org-jump{top:79px}}
 @media(max-width:650px){.org-jump{top:75px}.org-jump-inner{justify-content:flex-start;padding-block:12px}}
 
+
+/* Wspólna opowieść o wsi: współczesność i krótka historia. */
+.village-history{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.village-history .timeline{margin-bottom:28px}
+.village-history .history-more{margin-top:18px}
+.village-history .history-button{white-space:normal;text-align:center}
+.village-history .history-notes{margin-top:18px;max-width:1000px}
+@media(max-width:650px){.village-history{margin-top:36px;padding-top:30px}.village-history .timeline{margin-bottom:20px}}
